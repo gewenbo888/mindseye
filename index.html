@@ -1,0 +1,1163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>The Mind's Eye — 心眼 · Visual & Verbal Thinking</title>
+
+<!-- SEO · GEO -->
+<meta name="description" content="A field study of visual vs. linguistic cognition — how Einstein, Tesla, da Vinci, and Temple Grandin thought differently from the rest of us, what 30% of cortex spent on vision actually does, why current AI lacks a 'mind's eye', and what would change if it grew one." />
+<meta name="keywords" content="visual thinking, linguistic thinking, mental imagery, cognition, Einstein, Tesla, Temple Grandin, neuroscience, cortical atlas, language brain, AI cognition, diffusion models, mind's eye, 视觉思维, 心眼" />
+<meta name="author" content="Gewenbo" />
+<link rel="canonical" href="https://mindseye.psyverse.fun/" />
+<link rel="alternate" hreflang="en" href="https://mindseye.psyverse.fun/" />
+<link rel="alternate" hreflang="zh-CN" href="https://mindseye.psyverse.fun/" />
+<link rel="alternate" hreflang="x-default" href="https://mindseye.psyverse.fun/" />
+<meta property="og:title" content="The Mind's Eye — Visual & Verbal Thinking" />
+<meta property="og:description" content="The cortex spends 30% on vision and less than 10% on language. So why do we treat thought as words?" />
+<meta property="og:url" content="https://mindseye.psyverse.fun/" />
+<meta property="og:site_name" content="Psyverse" />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="The Mind's Eye — Visual & Verbal Thinking" />
+<meta name="twitter:description" content="The cortex spends 30% on vision and less than 10% on language." />
+<meta name="robots" content="index, follow" />
+<meta name="theme-color" content="#f4eedf" />
+
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23f4eedf'/%3E%3Cellipse cx='32' cy='32' rx='22' ry='14' fill='none' stroke='%231a2438' stroke-width='2.5'/%3E%3Ccircle cx='32' cy='32' r='8' fill='%231a2438'/%3E%3Ccircle cx='32' cy='32' r='3.5' fill='%23c13d2c'/%3E%3C/svg%3E" />
+
+<script defer src="https://analytics-dashboard-two-blue.vercel.app/tracker.js"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "The Mind's Eye — Visual & Verbal Thinking",
+  "description": "A field study of visual vs. linguistic cognition — neuroscience, history, and the AI parallel.",
+  "url": "https://mindseye.psyverse.fun/",
+  "inLanguage": ["en", "zh-CN"],
+  "author": { "@type": "Person", "name": "Gewenbo", "url": "https://psyverse.fun/" },
+  "publisher": { "@type": "Organization", "name": "Psyverse", "url": "https://psyverse.fun/" }
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,300;1,6..72,400;1,6..72,500&family=JetBrains+Mono:wght@300;400;500;700&family=Noto+Serif+SC:wght@300;400;500;700;900&display=swap" rel="stylesheet" />
+
+<style>
+:root {
+  --paper: #f4eedf;
+  --paper-2: #ece4cc;
+  --paper-3: #e2d6b5;
+  --ink: #1a2438;
+  --ink-2: #2c3854;
+  --ink-soft: #525d7c;
+  --ink-faint: #8a8f9e;
+  --rule: #b8aa84;
+  --rule-soft: rgba(184, 170, 132, 0.4);
+  --vermilion: #c13d2c;
+  --vermilion-dark: #8b2818;
+  --ochre: #a87932;
+  --ochre-dark: #7a5621;
+  --teal: #2d7382;
+  --display: 'DM Serif Display', 'Didot', serif;
+  --serif: 'Newsreader', Georgia, serif;
+  --mono: 'JetBrains Mono', monospace;
+  --cjk: 'Noto Serif SC', serif;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 18px;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  background-image:
+    radial-gradient(circle at 15% 20%, rgba(168, 121, 50, 0.06) 0%, transparent 50%),
+    radial-gradient(circle at 85% 80%, rgba(193, 61, 44, 0.04) 0%, transparent 45%);
+}
+body::before {
+  content: '';
+  position: fixed; inset: 0; pointer-events: none; z-index: 1;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.1 0 0 0 0 0.08 0 0 0 0 0.05 0 0 0 0.15 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  opacity: 0.45; mix-blend-mode: multiply;
+}
+.wrap > * { position: relative; z-index: 2; }
+
+/* ── HEADER ─────────────────── */
+.bar {
+  max-width: 1200px; margin: 0 auto;
+  padding: 24px 40px 12px;
+  display: flex; justify-content: space-between; align-items: baseline;
+  border-bottom: 1px solid var(--rule);
+}
+.bar-brand {
+  font-family: var(--display); font-style: italic;
+  font-size: 22px; color: var(--ink);
+  text-decoration: none; letter-spacing: -0.01em;
+}
+.bar-brand .eye {
+  display: inline-block; width: 14px; height: 14px;
+  background: var(--vermilion); border-radius: 50%;
+  margin-right: 8px; vertical-align: 1px;
+  box-shadow: 0 0 0 3px var(--paper), 0 0 0 5px var(--ink);
+}
+.bar-meta {
+  font-family: var(--mono); font-size: 11px;
+  letter-spacing: 0.2em; color: var(--ink-soft);
+  text-transform: uppercase;
+}
+.bar-meta b { color: var(--vermilion); }
+
+.nav {
+  max-width: 1200px; margin: 0 auto;
+  padding: 12px 40px;
+  display: flex; flex-wrap: wrap; gap: 4px 22px;
+  font-family: var(--mono); font-size: 11px;
+  letter-spacing: 0.18em;
+  border-bottom: 1px solid var(--rule);
+}
+.nav a {
+  color: var(--ink-soft); text-decoration: none;
+  padding: 2px 0;
+  transition: color 0.2s;
+}
+.nav a:hover { color: var(--vermilion); }
+.nav a .num { color: var(--ochre); font-weight: 700; margin-right: 4px; }
+
+/* ── HERO ─────────────────── */
+.hero {
+  max-width: 1200px; margin: 0 auto;
+  padding: 80px 40px 100px;
+  display: grid;
+  grid-template-columns: 1fr 380px;
+  gap: 80px;
+  align-items: end;
+  border-bottom: 1px solid var(--rule);
+}
+.hero-eyebrow {
+  font-family: var(--mono); font-size: 11px;
+  letter-spacing: 0.4em; color: var(--vermilion);
+  margin-bottom: 24px;
+  text-transform: uppercase;
+}
+.hero-eyebrow::before { content: '§ '; color: var(--ochre); }
+.hero h1 {
+  font-family: var(--display); font-weight: 400;
+  font-size: clamp(54px, 8vw, 110px);
+  line-height: 1; color: var(--ink);
+  letter-spacing: -0.02em;
+  margin-bottom: 24px;
+}
+.hero h1 em {
+  font-style: italic; color: var(--vermilion);
+  font-weight: 400;
+}
+.hero-cn {
+  font-family: var(--cjk); font-weight: 300;
+  font-size: clamp(20px, 2vw, 28px);
+  letter-spacing: 0.5em;
+  color: var(--ink-soft);
+  margin-bottom: 32px; text-indent: 0.5em;
+}
+.hero-dek {
+  font-family: var(--serif); font-style: italic;
+  font-weight: 300;
+  font-size: clamp(20px, 2.2vw, 26px);
+  line-height: 1.45;
+  color: var(--ink-2);
+  max-width: 640px;
+}
+.hero-dek strong {
+  font-style: normal; color: var(--vermilion);
+  font-weight: 600;
+}
+.hero-side {
+  font-family: var(--mono); font-size: 12px;
+  line-height: 1.7;
+  color: var(--ink-soft);
+  border-left: 2px solid var(--vermilion);
+  padding-left: 24px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+.hero-side dt {
+  color: var(--vermilion); margin-top: 14px;
+  font-weight: 600;
+}
+.hero-side dt:first-child { margin-top: 0; }
+.hero-side dd { color: var(--ink); text-transform: none; letter-spacing: 0; font-family: var(--serif); font-size: 15px; line-height: 1.5; margin-bottom: 4px; }
+
+/* ── SECTION ─────────────────── */
+section {
+  padding: 88px 40px;
+  border-bottom: 1px solid var(--rule);
+  max-width: 1200px; margin: 0 auto;
+}
+.sec-head {
+  display: grid;
+  grid-template-columns: 60px 1fr auto;
+  gap: 32px; align-items: end;
+  margin-bottom: 56px;
+  padding-bottom: 24px;
+  border-bottom: 2px solid var(--ink);
+}
+.sec-num {
+  font-family: var(--display); font-style: italic;
+  font-size: 64px; line-height: 1;
+  color: var(--vermilion);
+  font-weight: 400;
+}
+.sec-title {
+  font-family: var(--display); font-weight: 400;
+  font-size: clamp(32px, 4vw, 48px);
+  line-height: 1.05;
+  color: var(--ink);
+  letter-spacing: -0.015em;
+}
+.sec-title .cn {
+  display: block;
+  font-family: var(--cjk); font-weight: 400;
+  font-size: 0.4em; letter-spacing: 0.3em;
+  color: var(--ink-faint);
+  margin-top: 10px;
+}
+.sec-stamp {
+  font-family: var(--mono); font-size: 11px;
+  letter-spacing: 0.18em; color: var(--ink-soft);
+  text-align: right; line-height: 1.6;
+  text-transform: uppercase;
+}
+.sec-stamp b { color: var(--vermilion); display: block; margin-top: 4px; }
+
+/* ── §1 SPECTRUM ─────────────────── */
+.spectrum {
+  background: linear-gradient(to right, var(--paper-2) 0%, var(--paper-3) 100%);
+  border: 1px solid var(--rule);
+  padding: 48px 40px;
+  margin-bottom: 32px;
+  position: relative;
+}
+.spectrum-axis {
+  display: flex; justify-content: space-between; align-items: center;
+  font-family: var(--mono); font-size: 12px;
+  letter-spacing: 0.2em; color: var(--ink-soft);
+  text-transform: uppercase;
+  margin-bottom: 18px;
+}
+.spectrum-axis .pole {
+  font-family: var(--display); font-size: 28px;
+  font-style: italic; letter-spacing: -0.01em;
+  text-transform: none;
+}
+.spectrum-axis .pole.left { color: var(--vermilion); }
+.spectrum-axis .pole.right { color: var(--teal); }
+.spectrum-bar {
+  height: 8px;
+  background: linear-gradient(to right, var(--vermilion) 0%, var(--ochre) 50%, var(--teal) 100%);
+  margin: 8px 0 12px;
+  position: relative;
+}
+.spectrum-marks {
+  display: flex; justify-content: space-between;
+  font-family: var(--mono); font-size: 10px;
+  color: var(--ink-faint);
+  letter-spacing: 0.1em;
+}
+.spectrum-body {
+  font-family: var(--serif); font-size: 17px;
+  line-height: 1.7; color: var(--ink-2);
+  margin-top: 28px;
+  max-width: 900px;
+}
+.spectrum-body em { color: var(--vermilion); font-style: italic; font-weight: 500; }
+
+/* ── §2 VISUALIZERS ─────────────────── */
+.figures {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: var(--rule);
+  border: 1px solid var(--rule);
+}
+.figure {
+  background: var(--paper);
+  padding: 28px 24px;
+  position: relative;
+  transition: background 0.3s;
+}
+.figure:hover { background: var(--paper-2); }
+.figure-meta {
+  font-family: var(--mono); font-size: 10px;
+  letter-spacing: 0.2em; color: var(--ochre);
+  margin-bottom: 6px;
+  text-transform: uppercase;
+}
+.figure-name {
+  font-family: var(--display); font-style: italic;
+  font-weight: 400; font-size: 28px;
+  line-height: 1.05; color: var(--ink);
+  margin-bottom: 4px;
+  letter-spacing: -0.01em;
+}
+.figure-life {
+  font-family: var(--mono); font-size: 11px;
+  color: var(--ink-faint); letter-spacing: 0.05em;
+  margin-bottom: 14px;
+}
+.figure-quote {
+  font-family: var(--serif); font-style: italic;
+  font-weight: 300;
+  font-size: 15px; line-height: 1.5;
+  color: var(--ink-2);
+  border-left: 2px solid var(--vermilion);
+  padding: 4px 0 4px 14px;
+  margin-bottom: 14px;
+}
+.figure-note {
+  font-size: 14px; line-height: 1.55;
+  color: var(--ink-soft);
+}
+.figure-note b { color: var(--ink); font-weight: 500; }
+
+/* ── §3 CORTICAL ATLAS ─────────────────── */
+.atlas-wrap {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 56px;
+  align-items: center;
+}
+.atlas-bars {
+  display: flex; flex-direction: column;
+  gap: 18px;
+}
+.atlas-row {
+  display: grid;
+  grid-template-columns: 180px 1fr 80px;
+  gap: 18px;
+  align-items: center;
+  font-family: var(--mono); font-size: 13px;
+}
+.atlas-name {
+  text-align: right;
+  color: var(--ink); font-weight: 500;
+  letter-spacing: 0.02em;
+}
+.atlas-name small {
+  display: block;
+  font-family: var(--serif); font-style: italic;
+  font-weight: 300;
+  color: var(--ink-faint); font-size: 12px;
+  margin-top: 2px;
+}
+.atlas-track {
+  background: var(--paper-2);
+  border: 1px solid var(--rule);
+  height: 28px;
+  position: relative;
+}
+.atlas-fill {
+  height: 100%; position: relative;
+  background: var(--vermilion);
+}
+.atlas-fill[data-zone="vis"]    { background: var(--vermilion); }
+.atlas-fill[data-zone="motor"]  { background: var(--ochre); }
+.atlas-fill[data-zone="pfc"]    { background: var(--teal); }
+.atlas-fill[data-zone="aud"]    { background: #6b8b9e; }
+.atlas-fill[data-zone="lang"]   { background: #c4a55e; }
+.atlas-fill[data-zone="olf"]    { background: #856b4f; }
+.atlas-pct {
+  font-weight: 700; color: var(--ink);
+  font-size: 14px;
+}
+.atlas-prose {
+  font-family: var(--serif); font-size: 16px;
+  line-height: 1.7; color: var(--ink-2);
+}
+.atlas-prose h3 {
+  font-family: var(--display); font-weight: 400;
+  font-style: italic; font-size: 22px;
+  color: var(--ink); margin-bottom: 14px;
+  border-bottom: 2px solid var(--vermilion);
+  padding-bottom: 8px;
+  display: inline-block;
+}
+.atlas-prose p { margin-bottom: 14px; }
+.atlas-prose em { color: var(--vermilion); font-style: italic; font-weight: 500; }
+
+/* ── PULL QUOTE ─────────────────── */
+.pull {
+  max-width: 920px; margin: 0 auto;
+  padding: 48px 40px;
+  text-align: center;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+  background: var(--paper-2);
+}
+.pull p {
+  font-family: var(--display); font-style: italic;
+  font-weight: 400;
+  font-size: clamp(24px, 3vw, 36px);
+  line-height: 1.3;
+  color: var(--ink);
+  margin-bottom: 14px;
+  letter-spacing: -0.01em;
+}
+.pull p em { color: var(--vermilion); font-style: italic; }
+.pull cite {
+  font-family: var(--mono); font-style: normal;
+  font-size: 11px; letter-spacing: 0.3em;
+  color: var(--ink-soft);
+  text-transform: uppercase;
+}
+
+/* ── §4 LANGUAGE AS OS ─────────────────── */
+.os-stack {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1px;
+  background: var(--rule);
+  border: 2px solid var(--ink);
+  margin: 32px 0;
+}
+.os-layer {
+  background: var(--paper);
+  padding: 24px 32px;
+  display: grid;
+  grid-template-columns: 100px 1fr 200px;
+  gap: 24px;
+  align-items: center;
+}
+.os-layer .lvl {
+  font-family: var(--mono); font-size: 11px;
+  letter-spacing: 0.25em; color: var(--vermilion);
+  font-weight: 700;
+}
+.os-layer .name {
+  font-family: var(--display); font-style: italic;
+  font-weight: 400; font-size: 22px;
+  color: var(--ink);
+  letter-spacing: -0.01em;
+}
+.os-layer .name small {
+  display: block;
+  font-family: var(--cjk); font-style: normal;
+  font-weight: 400;
+  font-size: 13px; letter-spacing: 0.2em;
+  color: var(--ink-faint);
+  margin-top: 2px;
+}
+.os-layer .desc {
+  font-family: var(--serif); font-size: 14px;
+  line-height: 1.5; color: var(--ink-2);
+}
+.os-layer[data-l="app"]    { background: var(--paper); }
+.os-layer[data-l="os"]     { background: var(--paper-2); border-top: 2px solid var(--vermilion); border-bottom: 2px solid var(--vermilion); }
+.os-layer[data-l="kernel"] { background: var(--paper-3); }
+.os-layer[data-l="hw"]     { background: #d4c79a; }
+
+/* ── §5 AI / MACHINE ─────────────────── */
+.machine {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1px;
+  background: var(--rule);
+  border: 1px solid var(--ink);
+}
+.machine-side {
+  background: var(--paper);
+  padding: 36px 32px;
+}
+.machine-side h3 {
+  font-family: var(--display); font-weight: 400;
+  font-size: 26px; color: var(--ink);
+  margin-bottom: 6px; line-height: 1.1;
+}
+.machine-side .role {
+  font-family: var(--mono); font-size: 11px;
+  letter-spacing: 0.2em; color: var(--vermilion);
+  margin-bottom: 18px;
+  text-transform: uppercase;
+}
+.machine-side p {
+  font-size: 15px; line-height: 1.6;
+  color: var(--ink-2);
+  margin-bottom: 12px;
+}
+.machine-side em { color: var(--vermilion); font-style: italic; font-weight: 500; }
+.machine-side ul {
+  list-style: none; padding: 0; margin: 14px 0;
+}
+.machine-side li {
+  padding: 6px 0 6px 18px;
+  position: relative;
+  font-size: 14px; color: var(--ink-2);
+  line-height: 1.5;
+}
+.machine-side li::before {
+  content: '◆';
+  position: absolute; left: 0; top: 8px;
+  color: var(--ochre); font-size: 10px;
+}
+.machine-side .tag {
+  display: inline-block;
+  font-family: var(--mono); font-size: 10px;
+  padding: 3px 10px;
+  background: var(--ink); color: var(--paper);
+  letter-spacing: 0.2em;
+  margin-bottom: 18px;
+}
+
+/* ── §6 PATH FORWARD ─────────────────── */
+.path {
+  display: grid;
+  grid-template-columns: 60px 1fr;
+  gap: 32px;
+  border-top: 1px solid var(--rule);
+  padding: 32px 0;
+}
+.path:last-child { border-bottom: 1px solid var(--rule); }
+.path .num {
+  font-family: var(--display); font-style: italic;
+  font-weight: 400; font-size: 48px;
+  color: var(--vermilion); line-height: 1;
+}
+.path .body h4 {
+  font-family: var(--display); font-style: italic;
+  font-weight: 400; font-size: 24px;
+  color: var(--ink); margin-bottom: 6px;
+  line-height: 1.15;
+}
+.path .body h4 small {
+  display: block;
+  font-family: var(--cjk); font-style: normal;
+  font-size: 13px; color: var(--ink-faint);
+  letter-spacing: 0.2em;
+  margin-top: 4px;
+}
+.path .body p {
+  font-size: 15.5px; line-height: 1.65;
+  color: var(--ink-2);
+  margin-top: 10px;
+}
+.path .body p em { color: var(--vermilion); font-style: italic; font-weight: 500; }
+
+/* ── §7 SELF-TEST ─────────────────── */
+.test {
+  background: var(--paper-2);
+  border: 1px solid var(--rule);
+  padding: 40px;
+}
+.test-q {
+  padding: 18px 0;
+  border-bottom: 1px dotted var(--rule);
+  display: grid;
+  grid-template-columns: 40px 1fr;
+  gap: 18px;
+  align-items: start;
+}
+.test-q:last-child { border-bottom: none; }
+.test-q .qn {
+  font-family: var(--display); font-style: italic;
+  font-size: 24px; color: var(--ochre);
+  line-height: 1;
+}
+.test-q .body {
+  font-family: var(--serif); font-size: 16px;
+  line-height: 1.5; color: var(--ink);
+}
+.test-q .body em {
+  display: block;
+  font-family: var(--serif); font-style: italic;
+  font-size: 13px; color: var(--ink-soft);
+  margin-top: 6px;
+}
+.test-result {
+  margin-top: 28px; padding-top: 24px;
+  border-top: 2px solid var(--vermilion);
+  font-family: var(--mono); font-size: 12px;
+  letter-spacing: 0.1em; color: var(--ink-soft);
+  text-transform: uppercase;
+  text-align: center;
+}
+.test-result b { color: var(--vermilion); }
+
+/* ── READING ─────────────────── */
+.reading {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 36px;
+}
+.reading-col h3 {
+  font-family: var(--display); font-style: italic;
+  font-weight: 400; font-size: 22px;
+  color: var(--vermilion);
+  border-bottom: 2px solid var(--ink);
+  padding-bottom: 10px;
+  margin-bottom: 16px;
+}
+.reading-col ul { list-style: none; }
+.reading-col li {
+  padding: 9px 0;
+  border-bottom: 1px dotted var(--rule-soft);
+  font-size: 14.5px; line-height: 1.4;
+  color: var(--ink);
+}
+.reading-col li em {
+  display: block;
+  font-family: var(--mono); font-style: normal;
+  font-size: 11px; color: var(--ink-faint);
+  letter-spacing: 0.05em;
+  margin-top: 2px;
+}
+
+/* ── FOOTER ─────────────────── */
+footer {
+  max-width: 1200px; margin: 0 auto;
+  padding: 56px 40px 36px;
+  text-align: center;
+  border-top: 2px solid var(--vermilion);
+}
+.foot-coda {
+  font-family: var(--display); font-style: italic;
+  font-size: clamp(22px, 2.6vw, 30px);
+  color: var(--ink); line-height: 1.4;
+  margin-bottom: 22px;
+  max-width: 720px;
+  margin-left: auto; margin-right: auto;
+}
+.foot-coda em { color: var(--vermilion); }
+.foot-meta {
+  font-family: var(--mono); font-size: 11px;
+  letter-spacing: 0.25em; color: var(--ink-faint);
+  text-transform: uppercase;
+}
+.foot-meta a {
+  color: var(--vermilion); text-decoration: none;
+  margin: 0 8px;
+}
+.foot-meta a:hover { color: var(--ink); text-decoration: underline; }
+
+/* ── RESPONSIVE ─────────────────── */
+@media (max-width: 900px) {
+  .hero { grid-template-columns: 1fr; gap: 32px; padding: 56px 22px; }
+  .hero-side { border-left: none; border-top: 2px solid var(--vermilion); padding: 24px 0 0; }
+  .figures { grid-template-columns: 1fr; }
+  .atlas-wrap { grid-template-columns: 1fr; gap: 32px; }
+  .atlas-row { grid-template-columns: 100px 1fr 50px; gap: 12px; font-size: 11px; }
+  .os-layer { grid-template-columns: 1fr; gap: 8px; padding: 20px; }
+  .machine { grid-template-columns: 1fr; }
+  .reading { grid-template-columns: 1fr; }
+  .test { padding: 24px; }
+  section { padding: 56px 22px; }
+  .sec-head { grid-template-columns: 1fr; gap: 12px; }
+  .sec-stamp { text-align: left; }
+  .bar { padding: 20px 22px 10px; flex-direction: column; align-items: flex-start; gap: 6px; }
+  .nav { padding: 10px 22px; gap: 6px 12px; font-size: 10px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<!-- ═══════ HEADER ═══════ -->
+<header class="bar">
+  <a href="#top" class="bar-brand"><span class="eye"></span>The Mind's Eye</a>
+  <span class="bar-meta">A Field Study · <b>2026</b> · Edition One</span>
+</header>
+<nav class="nav">
+  <a href="#spectrum"><span class="num">01</span>Spectrum</a>
+  <a href="#figures"><span class="num">02</span>Visualizers</a>
+  <a href="#atlas"><span class="num">03</span>Cortical Atlas</a>
+  <a href="#os"><span class="num">04</span>Language as OS</a>
+  <a href="#machine"><span class="num">05</span>Machine Mind</a>
+  <a href="#path"><span class="num">06</span>Path Forward</a>
+  <a href="#test"><span class="num">07</span>Test Yourself</a>
+  <a href="#reading"><span class="num">08</span>Reading</a>
+</nav>
+
+<!-- ═══════ HERO ═══════ -->
+<section class="hero" id="top" style="border-bottom:1px solid var(--rule);">
+  <div>
+    <div class="hero-eyebrow">A Field Study</div>
+    <h1>The Mind's <em>Eye</em></h1>
+    <div class="hero-cn">心 眼</div>
+    <p class="hero-dek">
+      Some people think in <strong>pictures</strong>. Others think in <strong>words</strong>. The cortex spends roughly thirty percent of its real estate on vision and less than ten on language — and yet we narrate thought as if it were a sentence. This is a field study of the gap.
+    </p>
+  </div>
+  <dl class="hero-side">
+    <dt>FILED</dt><dd>2026 · Edition One</dd>
+    <dt>SUBJECTS</dt><dd>Einstein · Tesla · da Vinci · Grandin · Faraday · Kekulé</dd>
+    <dt>SCOPE</dt><dd>Cognition · Neuroanatomy · AI</dd>
+    <dt>RUN TIME</dt><dd>~12 minutes of slow reading</dd>
+  </dl>
+</section>
+
+<!-- ═══════ §1 SPECTRUM ═══════ -->
+<section id="spectrum">
+  <div class="sec-head">
+    <div class="sec-num">I</div>
+    <div>
+      <h2 class="sec-title">The Spectrum<span class="cn">两 极 之 间</span></h2>
+    </div>
+    <div class="sec-stamp">§ 01<br/><b>Visual ↔ Verbal</b></div>
+  </div>
+
+  <div class="spectrum">
+    <div class="spectrum-axis">
+      <span class="pole left">Visualizer</span>
+      <span class="pole right">Verbalizer</span>
+    </div>
+    <div class="spectrum-bar"></div>
+    <div class="spectrum-marks">
+      <span>thinks in pictures, scenes, diagrams</span>
+      <span>thinks in propositions, sentences, names</span>
+    </div>
+  </div>
+
+  <p class="spectrum-body">
+    No one is purely one or the other. Most minds <em>blend</em> — drafting a sentence while a faint image flickers, or rotating a mental object while sub-vocalising its name. But the dominant gear differs from person to person, and the cost of being miscast is real: the visualizer who is taught to "show your work" in equations alone, the verbalizer who is told to "see it in your head" before they can. Schools, workplaces, and cultures often privilege the verbal pole because it is easier to <em>grade</em>. The visualizer's strongest asset — direct, parallel, manipulable mental scenes — is largely invisible to a marker.
+  </p>
+  <p class="spectrum-body">
+    A useful asymmetry to remember: <em>language is serial, vision is parallel</em>. A sentence arrives one word at a time; a scene arrives all at once. This asymmetry shows up in everything from how children solve geometry, to how engineers debug systems, to how AI models do — or don't — imagine.
+  </p>
+</section>
+
+<!-- ═══════ §2 VISUALIZERS ═══════ -->
+<section id="figures">
+  <div class="sec-head">
+    <div class="sec-num">II</div>
+    <div>
+      <h2 class="sec-title">The Visualizers<span class="cn">用 图 思 考 之 人</span></h2>
+    </div>
+    <div class="sec-stamp">§ 02<br/><b>Six Case Studies</b></div>
+  </div>
+
+  <div class="figures">
+
+    <div class="figure">
+      <div class="figure-meta">PHYSICS · 20C</div>
+      <h3 class="figure-name">Albert Einstein</h3>
+      <div class="figure-life">1879 – 1955 · Germany / USA</div>
+      <p class="figure-quote">"Words and language, written or spoken, do not seem to play any role in my mechanism of thought."</p>
+      <p class="figure-note">
+        Special relativity began with a <b>thought experiment</b>: a sixteen-year-old Einstein imagined himself riding alongside a beam of light. The mathematics came later — many years later, by his own account. He repeatedly described his cognition as combinatorial play with <b>"more or less clear images"</b>; words were a translation step, not the substrate.
+      </p>
+    </div>
+
+    <div class="figure">
+      <div class="figure-meta">ELECTRICAL · 19–20C</div>
+      <h3 class="figure-name">Nikola Tesla</h3>
+      <div class="figure-life">1856 – 1943 · Croatia / USA</div>
+      <p class="figure-quote">"I do not need any models, drawings or experiments. I can picture them all in my mind."</p>
+      <p class="figure-note">
+        Tesla famously claimed to <b>build and run machines in his head</b> — running them mentally for weeks, then disassembling them to inspect for wear before any metal was cut. Whatever the embellishment, his contemporaries verified that working prototypes regularly emerged the first time he committed them to materials.
+      </p>
+    </div>
+
+    <div class="figure">
+      <div class="figure-meta">RENAISSANCE</div>
+      <h3 class="figure-name">Leonardo da Vinci</h3>
+      <div class="figure-life">1452 – 1519 · Italy</div>
+      <p class="figure-quote">"Painting is poetry that is seen rather than felt, and poetry is painting that is felt rather than seen."</p>
+      <p class="figure-note">
+        Leonardo's notebooks are not illustrated text — they are <b>visual reasoning</b> with text annotations. Anatomy, hydraulics, flight, optics: each investigated by drawing, each conclusion drawn from the drawing rather than from prose. He called the eye "the window of the soul" — for him it was also the workbench.
+      </p>
+    </div>
+
+    <div class="figure">
+      <div class="figure-meta">ANIMAL SCIENCE · 21C</div>
+      <h3 class="figure-name">Temple Grandin</h3>
+      <div class="figure-life">b. 1947 · USA</div>
+      <p class="figure-quote">"My mind is similar to an Internet search engine, set to locate photos."</p>
+      <p class="figure-note">
+        Grandin's autism is bound up with one of the most <b>extreme visual cognitions</b> on record. She designed humane livestock-handling facilities by walking, mentally, through the animal's eye-line — anticipating shadows, reflections, and movement vectors that a verbal-dominant designer would simply not notice. Half of US cattle now pass through systems she designed.
+      </p>
+    </div>
+
+    <div class="figure">
+      <div class="figure-meta">ELECTROMAGNETISM · 19C</div>
+      <h3 class="figure-name">Michael Faraday</h3>
+      <div class="figure-life">1791 – 1867 · England</div>
+      <p class="figure-quote">"I have far more confidence in the one man who works mentally and bodily at a matter than in the six who only talk about it."</p>
+      <p class="figure-note">
+        Faraday had no formal mathematical training. His <b>field-line</b> visualization — invisible curves of force filling space — was a working tool he could literally see in his mind's eye. Maxwell, mathematically gifted but visually appreciative, later wrote the field equations precisely <em>because Faraday had already seen the field</em>.
+      </p>
+    </div>
+
+    <div class="figure">
+      <div class="figure-meta">CHEMISTRY · 19C</div>
+      <h3 class="figure-name">August Kekulé</h3>
+      <div class="figure-life">1829 – 1896 · Germany</div>
+      <p class="figure-quote">"I saw the atoms gambolling before my eyes… one of the snakes had seized hold of its own tail."</p>
+      <p class="figure-note">
+        Kekulé deduced the <b>ring structure of benzene</b> from a daydream — a snake biting its own tail. Whether this is a true reverie or an after-the-fact narrative, the underlying cognitive move is canonical: <b>structural insight arriving as image first, formula second</b>.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══════ PULL QUOTE ═══════ -->
+<div class="pull">
+  <p>"Most of the fundamental ideas of science are <em>essentially simple</em>, and may, as a rule, be expressed in a language comprehensible to everyone."</p>
+  <cite>Albert Einstein · 1938</cite>
+</div>
+
+<!-- ═══════ §3 CORTICAL ATLAS ═══════ -->
+<section id="atlas">
+  <div class="sec-head">
+    <div class="sec-num">III</div>
+    <div>
+      <h2 class="sec-title">The Cortical Atlas<span class="cn">大 脑 皮 层 分 工</span></h2>
+    </div>
+    <div class="sec-stamp">§ 03<br/><b>Where the cortex spends its acres</b></div>
+  </div>
+
+  <div class="atlas-wrap">
+
+    <div class="atlas-bars">
+      <div class="atlas-row">
+        <div class="atlas-name">Visual Cortex<small>seeing & imagining</small></div>
+        <div class="atlas-track"><div class="atlas-fill" data-zone="vis" style="width:90%"></div></div>
+        <div class="atlas-pct">25–30%</div>
+      </div>
+      <div class="atlas-row">
+        <div class="atlas-name">Prefrontal<small>planning · self · meta</small></div>
+        <div class="atlas-track"><div class="atlas-fill" data-zone="pfc" style="width:85%"></div></div>
+        <div class="atlas-pct">25–30%</div>
+      </div>
+      <div class="atlas-row">
+        <div class="atlas-name">Motor / Somatosensory<small>body & action</small></div>
+        <div class="atlas-track"><div class="atlas-fill" data-zone="motor" style="width:60%"></div></div>
+        <div class="atlas-pct">15–20%</div>
+      </div>
+      <div class="atlas-row">
+        <div class="atlas-name">Language Regions<small>Broca · Wernicke et al.</small></div>
+        <div class="atlas-track"><div class="atlas-fill" data-zone="lang" style="width:25%"></div></div>
+        <div class="atlas-pct">5–10%</div>
+      </div>
+      <div class="atlas-row">
+        <div class="atlas-name">Auditory<small>tones · phonemes</small></div>
+        <div class="atlas-track"><div class="atlas-fill" data-zone="aud" style="width:20%"></div></div>
+        <div class="atlas-pct">3–8%</div>
+      </div>
+      <div class="atlas-row">
+        <div class="atlas-name">Olfactory<small>smell</small></div>
+        <div class="atlas-track"><div class="atlas-fill" data-zone="olf" style="width:3%"></div></div>
+        <div class="atlas-pct">&lt; 1%</div>
+      </div>
+    </div>
+
+    <div class="atlas-prose">
+      <h3>What the budget tells us</h3>
+      <p>
+        Three things jump out. First: <em>vision is the dominant tenant</em>. A quarter to a third of the cortical sheet is dedicated to processing what the eye delivers — far more than any other modality. Second: <em>language is small</em> by comparison. The classical Broca and Wernicke regions, even with their extended networks, are a thin slice of the pie. Third: language is not even a unitary subsystem — it borrows generously from motor regions (for articulation), auditory regions (for phonology), and the prefrontal cortex (for syntax and planning).
+      </p>
+      <p>
+        The naive folk theory — <em>"thought = inner speech"</em> — is the modality with the smallest dedicated footprint claiming the throne. The richer truth is that <em>most of cognition runs below the speech layer</em>, in regions evolution invested in vastly more aggressively.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══════ §4 LANGUAGE AS OS ═══════ -->
+<section id="os">
+  <div class="sec-head">
+    <div class="sec-num">IV</div>
+    <div>
+      <h2 class="sec-title">Language as Operating System<span class="cn">语 言 即 操 作 系 统</span></h2>
+    </div>
+    <div class="sec-stamp">§ 04<br/><b>Not a region — a layer</b></div>
+  </div>
+
+  <p style="font-family:var(--serif);font-size:17px;line-height:1.7;color:var(--ink-2);max-width:920px;margin-bottom:24px;">
+    If language doesn't fit into one cortical district, what is it? Better metaphor: an <em>operating system</em>. Vision, motor, memory, emotion all run as native processes. Language is the <em>shared interface</em> through which they coordinate, schedule, and report — both internally (inner speech) and externally (conversation, instruction, writing).
+  </p>
+
+  <div class="os-stack">
+
+    <div class="os-layer" data-l="app">
+      <div class="lvl">L4 · APPS</div>
+      <div class="name">Conscious Thought<small>自 觉 思 维</small></div>
+      <div class="desc">Inner monologue, deliberation, narrative self, instruction-following.</div>
+    </div>
+
+    <div class="os-layer" data-l="os">
+      <div class="lvl">L3 · OS</div>
+      <div class="name">Language Layer<small>语 言 层</small></div>
+      <div class="desc">Coordinates and labels processes from below. <b>Not a single region</b> — a distributed protocol that lets vision, memory, motor, and emotion exchange tokens. This is where humans differ most from other primates.</div>
+    </div>
+
+    <div class="os-layer" data-l="kernel">
+      <div class="lvl">L2 · KERNEL</div>
+      <div class="name">Cortical Subsystems<small>皮 层 子 系 统</small></div>
+      <div class="desc">Visual cortex, motor cortex, somatosensory, auditory, prefrontal. The major capabilities. Most cognition happens here, sub-linguistically.</div>
+    </div>
+
+    <div class="os-layer" data-l="hw">
+      <div class="lvl">L1 · HARDWARE</div>
+      <div class="name">Brainstem & Thalamus<small>脑 干 与 丘 脑</small></div>
+      <div class="desc">Heart-rate, breath, sleep, arousal, sensory routing. The kernel of the kernel — most of it never crosses into awareness.</div>
+    </div>
+
+  </div>
+
+  <p style="font-family:var(--serif);font-style:italic;font-size:16px;color:var(--ink-soft);max-width:880px;margin-top:24px;">
+    The implication: a "verbal" thinker isn't running thought in the language layer alone — they are simply <em>logging and routing more of it through the language API</em>. A "visual" thinker keeps more cognition native to the visual subsystem, never serializing it into words. Both are using the whole stack; they differ in which calls cross the OS boundary.
+  </p>
+</section>
+
+<!-- ═══════ §5 MACHINE MIND ═══════ -->
+<section id="machine">
+  <div class="sec-head">
+    <div class="sec-num">V</div>
+    <div>
+      <h2 class="sec-title">The Machine Mind<span class="cn">机 器 之 思</span></h2>
+    </div>
+    <div class="sec-stamp">§ 05<br/><b>The asymmetry inside AI</b></div>
+  </div>
+
+  <div class="machine">
+
+    <div class="machine-side">
+      <span class="tag">VERBAL CHANNEL</span>
+      <h3>Large Language Models</h3>
+      <div class="role">GPT · Claude · Gemini · Llama</div>
+      <p>
+        Trained almost entirely on <em>text</em>. The medium of cognition is the token sequence. Even when given image inputs (multimodal LLMs), the picture is collapsed to embeddings and processed inside the language scaffolding.
+      </p>
+      <ul>
+        <li>Strong at: reasoning sequentially, citing, summarising, instructing.</li>
+        <li>Weak at: rotating an object, simulating physics, sketching a layout, "seeing" a scene before describing it.</li>
+        <li>Has tools that can <b>generate</b> images. Lacks the inner workspace where images can be <b>manipulated</b> mid-thought.</li>
+      </ul>
+      <p style="margin-top:14px;">
+        Effectively: a brilliant verbalizer with no mind's eye. Excellent at tasks that compress to language. Brittle at tasks that don't.
+      </p>
+    </div>
+
+    <div class="machine-side">
+      <span class="tag">VISUAL CHANNEL</span>
+      <h3>Diffusion & Vision Models</h3>
+      <div class="role">Stable Diffusion · DALL·E · Sora · Flux</div>
+      <p>
+        Operate in <em>pixel and latent visual space</em>. Genuinely fluent in images, motion, lighting. Yet they don't <em>understand</em> what they generate — there is no propositional model, no symbolic reasoning, no goal-directed planning.
+      </p>
+      <ul>
+        <li>Strong at: rendering, style transfer, photorealism, motion synthesis.</li>
+        <li>Weak at: counting fingers, holding a multi-step goal, refusing an impossible request, explaining its own work.</li>
+        <li>Pure visual cortex without prefrontal cortex — vivid, occasionally hallucinatory, never reflective.</li>
+      </ul>
+      <p style="margin-top:14px;">
+        Effectively: a visualizer with no inner narrator. Conjures scenes but can't critique them.
+      </p>
+    </div>
+
+  </div>
+
+  <p style="font-family:var(--serif);font-style:italic;font-size:18px;color:var(--ink);max-width:920px;margin:32px auto 0;text-align:center;border-top:1px solid var(--rule);padding-top:24px;">
+    The two halves of the AI ecosystem map suspiciously onto the two thinking modes — and neither half, alone, can do what an ordinary human cognition does in a coffee-shop conversation.
+  </p>
+</section>
+
+<!-- ═══════ §6 PATH FORWARD ═══════ -->
+<section id="path">
+  <div class="sec-head">
+    <div class="sec-num">VI</div>
+    <div>
+      <h2 class="sec-title">What a True Mind's Eye Would Need<span class="cn">机 器 心 眼 之 路</span></h2>
+    </div>
+    <div class="sec-stamp">§ 06<br/><b>Six requirements</b></div>
+  </div>
+
+  <div class="path">
+    <div class="num">01</div>
+    <div class="body">
+      <h4>A Manipulable Visual Workspace<small>可 操 作 的 视 觉 工 作 区</small></h4>
+      <p>An internal canvas the model can both <em>generate</em> on and <em>read from</em>. Not "produce an image and forget" — but place an object, rotate it, occlude it, query its new geometry, all without leaving the workspace.</p>
+    </div>
+  </div>
+
+  <div class="path">
+    <div class="num">02</div>
+    <div class="body">
+      <h4>Bidirectional Language ↔ Vision Coupling<small>语 言 与 视 觉 双 向 接 口</small></h4>
+      <p>Not just text-to-image. A model that, when reasoning verbally about a system, can <em>spawn a sketch</em>, inspect it, edit it, and let the inspection update its proposition. And vice versa — let an image's contents shape the next sentence.</p>
+    </div>
+  </div>
+
+  <div class="path">
+    <div class="num">03</div>
+    <div class="body">
+      <h4>An Object Permanence Memory<small>物 体 持 续 性 记 忆</small></h4>
+      <p>Mental objects must persist between thoughts. Tesla mentally ran a turbine for weeks; current visual generators forget the previous frame in milliseconds. Without persistence, no simulation, no design, no mental engineering.</p>
+    </div>
+  </div>
+
+  <div class="path">
+    <div class="num">04</div>
+    <div class="body">
+      <h4>Embodied Spatial Priors<small>具 身 空 间 先 验</small></h4>
+      <p>Real visualizers learn space by moving through it. AI agents that train in simulated and physical environments — robotics, drones, embodied research labs — accumulate the spatial intuitions a chat-only model never can. <em>You learn the world by bumping into it.</em></p>
+    </div>
+  </div>
+
+  <div class="path">
+    <div class="num">05</div>
+    <div class="body">
+      <h4>Symbolic ↔ Iconic Translation<small>符 号 与 图 像 互 译</small></h4>
+      <p>The capacity to swap between a propositional representation ("the lever rotates 30° around point P") and a vivid image of the same — and to debug discrepancies between the two. This is what Faraday and Maxwell did between them; future AI may need to do it inside one model.</p>
+    </div>
+  </div>
+
+  <div class="path">
+    <div class="num">06</div>
+    <div class="body">
+      <h4>A Self-Critique Loop That Operates in Both Channels<small>双 通 道 自 我 审 视</small></h4>
+      <p>Reasoning models already self-critique in text. The next step is critique in images — a model that looks at its own generated diagram and flags "this gear can't actually mesh" or "the perspective is impossible". Currently the visual side hallucinates with confidence because nothing inside is calling it out.</p>
+    </div>
+  </div>
+
+</section>
+
+<!-- ═══════ §7 SELF-TEST ═══════ -->
+<section id="test">
+  <div class="sec-head">
+    <div class="sec-num">VII</div>
+    <div>
+      <h2 class="sec-title">Test Yourself<span class="cn">自 测</span></h2>
+    </div>
+    <div class="sec-stamp">§ 07<br/><b>Eight informal questions</b></div>
+  </div>
+
+  <div class="test">
+
+    <div class="test-q">
+      <span class="qn">Q1.</span>
+      <div class="body">When you remember the front door of your childhood home, do you <b>see</b> it (paint colour, handle, smell of the wood) or <b>recall facts about it</b> (it was wooden, slightly faded blue, north-facing)?
+        <em>Visualizers see. Verbalizers list.</em></div>
+    </div>
+
+    <div class="test-q">
+      <span class="qn">Q2.</span>
+      <div class="body">Picture the letter <b>R</b>, then mentally <b>rotate it 90° clockwise</b>. How long did that take? Could you read off the new shape?
+        <em>Strong visualizers do this in under a second; strong verbalizers describe the operation rather than perform it.</em></div>
+    </div>
+
+    <div class="test-q">
+      <span class="qn">Q3.</span>
+      <div class="body">When you read fiction, do you <b>see the scene</b> like a film, or do you experience it as <b>language flowing past</b>?
+        <em>Some lifelong readers report no imagery at all (aphantasia). Others see continuously.</em></div>
+    </div>
+
+    <div class="test-q">
+      <span class="qn">Q4.</span>
+      <div class="body">When you plan your morning, do you <b>watch yourself moving through the kitchen</b>, or do you <b>list the steps</b>?
+        <em>Either is fine. Most people do some of both — but rarely in equal proportion.</em></div>
+    </div>
+
+    <div class="test-q">
+      <span class="qn">Q5.</span>
+      <div class="body">When solving an unfamiliar geometry problem, do you <b>draw a figure first</b>, or <b>write the equations first</b>?
+        <em>The famous "stop and draw" of mathematicians is a visualizer's reflex.</em></div>
+    </div>
+
+    <div class="test-q">
+      <span class="qn">Q6.</span>
+      <div class="body">Do you talk to yourself in your head <b>most of the time</b>, <b>occasionally</b>, or <b>almost never</b>?
+        <em>Inner speech is far less universal than introspection suggests.</em></div>
+    </div>
+
+    <div class="test-q">
+      <span class="qn">Q7.</span>
+      <div class="body">When given new directions to a place, do you find them easier as a <b>map</b> or as a <b>list of turns</b>?
+        <em>Maps for visualizers, turns for verbalizers — and the difference is often dramatic.</em></div>
+    </div>
+
+    <div class="test-q">
+      <span class="qn">Q8.</span>
+      <div class="body">When trying to recall a name that just escaped you, do you <b>see the person's face</b>, <b>hear their voice</b>, or <b>get a feeling of the shape of the name</b> ("starts with M, two syllables")?
+        <em>Different retrieval pathways reveal which sub-system tagged the memory in the first place.</em></div>
+    </div>
+
+    <div class="test-result">
+      Counted more <b>"see"</b> answers — you lean visualizer. More <b>"list / words"</b> — verbalizer. Mixed — almost everyone.
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══════ §8 READING ═══════ -->
+<section id="reading">
+  <div class="sec-head">
+    <div class="sec-num">VIII</div>
+    <div>
+      <h2 class="sec-title">Further Reading<span class="cn">延 伸 阅 读</span></h2>
+    </div>
+    <div class="sec-stamp">§ 08<br/><b>Books · papers · primary sources</b></div>
+  </div>
+
+  <div class="reading">
+
+    <div class="reading-col">
+      <h3>Books</h3>
+      <ul>
+        <li><b>Thinking in Pictures</b> — Temple Grandin, 1995<em>The first-person account that made visual cognition mainstream</em></li>
+        <li><b>Visual Thinking</b> — Temple Grandin, 2022<em>The updated argument: society undervalues object visualizers</em></li>
+        <li><b>The Mind's Eye</b> — Oliver Sacks, 2010<em>Case studies of vision lost, vision recovered, vision absent</em></li>
+        <li><b>The Master and His Emissary</b> — Iain McGilchrist, 2009<em>The two-hemisphere thesis — extended, controversial, generative</em></li>
+        <li><b>Hare Brain, Tortoise Mind</b> — Guy Claxton, 1997<em>The case for slower, image-based, sub-verbal cognition</em></li>
+        <li><b>Drawing on the Right Side of the Brain</b> — Betty Edwards, 1979<em>How learning to draw rewires the verbal-dominant adult</em></li>
+      </ul>
+    </div>
+
+    <div class="reading-col">
+      <h3>Primary Sources</h3>
+      <ul>
+        <li><b>Einstein letter to Hadamard</b> — 1945<em>"Words and language do not seem to play any role in my mechanism of thought."</em></li>
+        <li><b>Tesla, "My Inventions"</b> — 1919<em>The autobiographical account of building machines in the mind's eye</em></li>
+        <li><b>Faraday's Diary</b> — 1820–62<em>Field-line drawings as primary research instruments</em></li>
+        <li><b>Galton, "Statistics of Mental Imagery"</b> — 1880<em>The first survey to discover that some scientists imagined nothing at all</em></li>
+        <li><b>Kekulé's Berlin Address</b> — 1890<em>The famous benzene-snake reverie, recounted in his own voice</em></li>
+      </ul>
+    </div>
+
+    <div class="reading-col">
+      <h3>Modern Research</h3>
+      <ul>
+        <li><b>Aphantasia: a clinical update</b> — Adam Zeman, 2021<em>The newly named condition of mental-image absence</em></li>
+        <li><b>Mental rotation tasks</b> — Shepard & Metzler, 1971<em>The first quantification of visual reasoning speed</em></li>
+        <li><b>Spatial thinking & STEM outcomes</b> — Wai, Lubinski, Benbow, 2009<em>40-year longitudinal: spatial ability predicts science attainment</em></li>
+        <li><b>Cortical magnification & visual percepts</b> — Daniel & Whitteridge, 1961<em>Quantifying just how much cortex the eye claims</em></li>
+        <li><b>Inner speech variability</b> — Hurlburt & Heavey, 2018<em>Random-sample studies showing inner speech is far rarer than reported</em></li>
+        <li><b>Diffusion vs reasoning models</b> — research literature, 2022–<em>The asymmetry described in §5 is an active research frontier</em></li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══════ FOOTER ═══════ -->
+<footer>
+  <p class="foot-coda">
+    <em>"The eye sees only what the mind is prepared to comprehend."</em><br/>
+    <span style="font-family:var(--serif);font-style:normal;color:var(--ink-soft);font-size:15px;display:block;margin-top:14px;letter-spacing:0;">— Henri Bergson · attributed</span>
+  </p>
+  <div class="foot-meta">
+    <a href="https://psyverse.fun">psyverse.fun</a> ·
+    <a href="https://github.com/gewenbo888/mindseye">source</a> ·
+    Edition One · 心 眼
+  </div>
+</footer>
+
+</div>
+</body>
+</html>
